@@ -2,7 +2,7 @@
 
 Je développe des outils pour auditer des systèmes Linux, exploiter les journaux d’un lab SOC et documenter les investigations. Je travaille principalement avec Python, FastAPI et SQLite, avec une préférence pour les outils qui tournent en local.
 
-**[Projets phares](#projets-phares)** · **[Stack et outils](#stack-et-outils)** · **[Tous les dépôts](https://github.com/SonFire03?tab=repositories)**
+**[Projets phares](#projets-phares)** · **[Graphiques](#graphiques)** · **[Stack et outils](#stack-et-outils)** · **[Tous les dépôts](https://github.com/SonFire03?tab=repositories)**
 
 ## Projets phares
 
@@ -13,6 +13,18 @@ Je développe des outils pour auditer des systèmes Linux, exploiter les journau
 | **[IncidentDesk](https://github.com/SonFire03/DFIR_Case_Manager)** | Structurer une investigation avec une chronologie, des notes, des artefacts, des IOC et un rapport exportable. |
 | **[IOCvault](https://github.com/SonFire03/Threat_Intel_Aggregator)** | Importer, normaliser et prioriser des indicateurs de compromission avant de les exporter. |
 | **[PocketSOC](https://github.com/SonFire03/pocketsoc-termux)** | Faire du triage, collecter des éléments d’investigation et produire un rapport depuis Termux sur Android. |
+
+## Graphiques
+
+### Activité publique sur GitHub
+
+[![Contributions GitHub publiques de SonFire03 sur les 31 derniers jours](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SonFire03&bg_color=0c1119&color=c0ccd9&line=ff825d&point=ffb39b&area=true&hide_border=true&hide_title=true)](https://github.com/SonFire03#contribution-graph)
+
+[Voir le calendrier des contributions sur GitHub](https://github.com/SonFire03#contribution-graph)
+
+### Répartition des projets présentés
+
+![Sept projets par domaine principal · SOC et DFIR : 3 · Utilitaires Android et Linux : 2 · Durcissement Linux : 1 · Threat Intel : 1](assets/sonfire03-projects.png)
 
 ## Stack et outils
 
