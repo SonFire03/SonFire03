@@ -27,7 +27,7 @@ LIVE: SOC | DFIR | THREAT INTEL | AUTOMATION
 Automatisation, outils locaux, FastAPI, Linux. Open-source first.
 
 ## Stack
-`Python` · `FastAPI` · `SQLite` · `Linux` · `Rich` · `PySide6` · `React` · `TypeScript` · `Vite` · `GitHub Actions`
+[![Linux, Ubuntu, Kali Linux, Bash, Python, Docker, Git, GitHub, Flask, FastAPI, SQLite et Raspberry Pi](https://skillicons.dev/icons?i=linux,ubuntu,kali,bash,py,docker,git,github,flask,fastapi,sqlite,raspberrypi&perline=6)](https://skillicons.dev)
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sonfire03&theme=github_dark)
 
