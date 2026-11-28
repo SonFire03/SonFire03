@@ -1,23 +1,18 @@
-# SonFire03
-
-**Cybersécurité défensive · Linux · Automatisation**
+![SonFire03 — Cyberdéfense, Linux et automatisation](assets/sonfire03-banner.png)
 
 Je développe des outils pour auditer des systèmes Linux, exploiter les journaux d’un lab SOC et documenter les investigations. Je travaille principalement avec Python, FastAPI et SQLite, avec une préférence pour les outils qui tournent en local.
 
-[Voir les dépôts publics](https://github.com/SonFire03?tab=repositories)
+**[Projets phares](#projets-phares)** · **[Stack et outils](#stack-et-outils)** · **[Tous les dépôts](https://github.com/SonFire03?tab=repositories)**
 
 ## Projets phares
 
-- **[IronAudit](https://github.com/SonFire03/IronAudit)** — Audit du durcissement Linux en lecture seule, avec des constats classés par gravité, un score de risque et des rapports pour suivre les corrections.
-- **[Mini SOC Dashboard](https://github.com/SonFire03/mini_soc_dashboard)** — Tableau de bord FastAPI et SQLite pour ingérer des logs, repérer des comportements suspects, suivre les alertes et générer des rapports SOC.
-- **[IncidentDesk](https://github.com/SonFire03/DFIR_Case_Manager)** — Gestion des dossiers d’incident avec chronologie, notes d’analyse, artefacts, indicateurs de compromission et exports de rapports.
-- **[IOCvault](https://github.com/SonFire03/Threat_Intel_Aggregator)** — Gestion locale des indicateurs de compromission. Importe, normalise, déduplique et priorise les IP, domaines, URL et empreintes avant export.
-- **[PocketSOC](https://github.com/SonFire03/pocketsoc-termux)** — Boîte à outils en ligne de commande pour le triage, la collecte d’éléments d’investigation et les rapports sur Android avec Termux.
-
-## Autres projets
-
-- **[ADB Manager Pro](https://github.com/SonFire03/adb_manager)** — Console PySide6 pour le diagnostic Android via ADB, avec comparaison de l’état des applications avant et après intervention et export de dossiers de diagnostic.
-- **[GestureDesk](https://github.com/SonFire03/GestureDesk)** — Contrôle du bureau Linux par gestes de la main, avec Python, MediaPipe et une caméra USB.
+| Projet | Ce qu’il permet de faire |
+| --- | --- |
+| **[IronAudit](https://github.com/SonFire03/IronAudit)** | Auditer le durcissement Linux en lecture seule et prioriser les corrections selon les constats et le score de risque. |
+| **[Mini SOC Dashboard](https://github.com/SonFire03/mini_soc_dashboard)** | Ingérer des logs, repérer des comportements suspects, suivre les alertes et générer des rapports SOC. |
+| **[IncidentDesk](https://github.com/SonFire03/DFIR_Case_Manager)** | Structurer une investigation avec une chronologie, des notes, des artefacts, des IOC et un rapport exportable. |
+| **[IOCvault](https://github.com/SonFire03/Threat_Intel_Aggregator)** | Importer, normaliser et prioriser des indicateurs de compromission avant de les exporter. |
+| **[PocketSOC](https://github.com/SonFire03/pocketsoc-termux)** | Faire du triage, collecter des éléments d’investigation et produire un rapport depuis Termux sur Android. |
 
 ## Stack et outils
 
@@ -27,6 +22,11 @@ Je développe des outils pour auditer des systèmes Linux, exploiter les journau
 - **Labs SOC** · Wazuh et Cowrie
 - **Android** · ADB, Termux, Kotlin et Jetpack Compose
 - **IA locale** · Ollama
+
+## Autres projets
+
+- **[ADB Manager Pro](https://github.com/SonFire03/adb_manager)** · Diagnostic Android via ADB, comparaison de l’état des applications et export de dossiers de diagnostic.
+- **[GestureDesk](https://github.com/SonFire03/GestureDesk)** · Contrôle du bureau Linux par gestes de la main avec Python, MediaPipe et une caméra USB.
 
 ## Comment je travaille
 
