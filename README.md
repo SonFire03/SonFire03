@@ -34,6 +34,8 @@ Automatisation, outils locaux, FastAPI, Linux. Open-source first.
 ## Stack
 `Python` · `FastAPI` · `SQLite` · `Linux` · `Rich` · `PySide6` · `React` · `TypeScript` · `Vite` · `GitHub Actions`
 
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sonfire03&theme=github_dark)
+
 ## Projets pinned
 | Repo | Rôle |
 |---|---|
