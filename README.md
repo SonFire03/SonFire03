@@ -1,5 +1,3 @@
-![SonFire03 — Cyberdéfense, Linux et automatisation](assets/sonfire03-banner.png)
-
 Je développe des outils pour auditer des systèmes Linux, exploiter les journaux d’un lab SOC et documenter les investigations. Je travaille principalement avec Python, FastAPI et SQLite, avec une préférence pour les outils qui tournent en local.
 
 **[Projets phares](#projets-phares)** · **[Graphiques](#graphiques)** · **[Stack et outils](#stack-et-outils)** · **[Tous les dépôts](https://github.com/SonFire03?tab=repositories)**
