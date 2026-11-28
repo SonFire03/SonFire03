@@ -26,11 +26,6 @@ LIVE: SOC | DFIR | THREAT INTEL | AUTOMATION
 
 Automatisation, outils locaux, FastAPI, Linux. Open-source first.
 
-## Focus
-- Outils cybersécurité prêts lab / prod légère
-- Automatisation SOC / DFIR / threat intel
-- Interfaces claires (TUI Rich, dashboards FastAPI, desktop PySide6)
-
 ## Stack
 `Python` · `FastAPI` · `SQLite` · `Linux` · `Rich` · `PySide6` · `React` · `TypeScript` · `Vite` · `GitHub Actions`
 
