@@ -1,42 +1,35 @@
-```bash                                                  
+# SonFire03
 
-┌──(root㉿sonfire)-[~/ops]
-└─$ whoami
-                                                                                                                                                                 
- ░▒▓███████▓▒░░▒▓██████▓▒░░▒▓███████▓▒░░▒▓████████▓▒░▒▓█▓▒░▒▓███████▓▒░░▒▓████████▓▒░▒▓████████▓▒░▒▓███████▓▒░  
-░▒▓█▓▒░      ░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░      ░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░      ░▒▓█▓▒░░▒▓█▓▒░      ░▒▓█▓▒░ 
-░▒▓█▓▒░      ░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░      ░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░      ░▒▓█▓▒░░▒▓█▓▒░      ░▒▓█▓▒░ 
- ░▒▓██████▓▒░░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓██████▓▒░ ░▒▓█▓▒░▒▓███████▓▒░░▒▓██████▓▒░ ░▒▓█▓▒░░▒▓█▓▒░▒▓███████▓▒░  
-       ░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░      ░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░      ░▒▓█▓▒░░▒▓█▓▒░      ░▒▓█▓▒░ 
-       ░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░      ░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░      ░▒▓█▓▒░░▒▓█▓▒░      ░▒▓█▓▒░ 
-░▒▓███████▓▒░ ░▒▓██████▓▒░░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░      ░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓████████▓▒░▒▓████████▓▒░▒▓███████▓▒░  
-                                                                                                                
-                                                                                                                                                                                                                                                                         
+**Cybersécurité défensive · Linux · Automatisation**
 
-┌──(root㉿sonfire)-[~/ops]
-└─$ ./status
-LIVE: SOC | DFIR | THREAT INTEL | AUTOMATION
-```
+Je développe des outils pour auditer des systèmes Linux, exploiter les journaux d’un lab SOC et documenter les investigations. Je travaille principalement avec Python, FastAPI et SQLite, avec une préférence pour les outils qui tournent en local.
 
-<h1 align="center">SONFIRE03 // OPERATIONAL PROFILE</h1>
+[Voir les dépôts publics](https://github.com/SonFire03?tab=repositories)
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=800&color=00FF41&center=true&vCenter=true&width=780&lines=Blue+Team+discipline.+Builder+instinct.;No+noise.+Only+impact." alt="Typing SVG" />
-</p>
+## Projets phares
 
-Automatisation, outils locaux, FastAPI, Linux. Open-source first.
+- **[IronAudit](https://github.com/SonFire03/IronAudit)** — Audit du durcissement Linux en lecture seule, avec des constats classés par gravité, un score de risque et des rapports pour suivre les corrections.
+- **[Mini SOC Dashboard](https://github.com/SonFire03/mini_soc_dashboard)** — Tableau de bord FastAPI et SQLite pour ingérer des logs, repérer des comportements suspects, suivre les alertes et générer des rapports SOC.
+- **[IncidentDesk](https://github.com/SonFire03/DFIR_Case_Manager)** — Gestion des dossiers d’incident avec chronologie, notes d’analyse, artefacts, indicateurs de compromission et exports de rapports.
+- **[IOCvault](https://github.com/SonFire03/Threat_Intel_Aggregator)** — Gestion locale des indicateurs de compromission. Importe, normalise, déduplique et priorise les IP, domaines, URL et empreintes avant export.
+- **[PocketSOC](https://github.com/SonFire03/pocketsoc-termux)** — Boîte à outils en ligne de commande pour le triage, la collecte d’éléments d’investigation et les rapports sur Android avec Termux.
 
-## Stack
-[![Linux, Ubuntu, Kali Linux, Bash, Python, Docker, Git, GitHub, Flask, FastAPI, SQLite et Raspberry Pi](https://skillicons.dev/icons?i=linux,ubuntu,kali,bash,py,docker,git,github,flask,fastapi,sqlite,raspberrypi&perline=6)](https://skillicons.dev)
+## Autres projets
 
-### Outils cyber
+- **[ADB Manager Pro](https://github.com/SonFire03/adb_manager)** — Console PySide6 pour le diagnostic Android via ADB, avec comparaison de l’état des applications avant et après intervention et export de dossiers de diagnostic.
+- **[GestureDesk](https://github.com/SonFire03/GestureDesk)** — Contrôle du bureau Linux par gestes de la main, avec Python, MediaPipe et une caméra USB.
 
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square)
-![Nmap](https://img.shields.io/badge/Nmap-164A7B?style=flat-square)
-![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=flat-square)
-![Cowrie](https://img.shields.io/badge/Cowrie-8B4513?style=flat-square)
-![tcpdump](https://img.shields.io/badge/tcpdump-164A7B?style=flat-square)
+## Stack et outils
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sonfire03&theme=github_dark)
+![Linux, Ubuntu, Kali Linux, Bash, Python, Docker, FastAPI, Flask, SQLite, Git, GitHub Actions et Raspberry Pi](https://skillicons.dev/icons?i=linux,ubuntu,kali,bash,py,docker,fastapi,flask,sqlite,git,githubactions,raspberrypi&perline=6)
 
-<p align="center"><b>"Pas de blabla. Des outils qui tiennent la charge."</b></p>
+- **Analyse réseau** · Wireshark, TShark, tcpdump et Nmap
+- **Labs SOC** · Wazuh et Cowrie
+- **Android** · ADB, Termux, Kotlin et Jetpack Compose
+- **IA locale** · Ollama
+
+## Comment je travaille
+
+- Je privilégie les contrôles en lecture seule quand l’objectif est d’auditer ou de diagnostiquer un système.
+- Je structure les résultats pour qu’ils soient exploitables après l’exécution, avec des constats, des chronologies ou des exports selon le projet.
+- J’utilise les tests automatisés et GitHub Actions pour vérifier les changements sur mes principaux outils.
