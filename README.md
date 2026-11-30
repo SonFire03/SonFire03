@@ -14,9 +14,6 @@ Je développe des outils pour auditer des systèmes Linux, exploiter les journau
 
 ## Graphiques
 
-### Activité publique sur GitHub
-
-[![Contributions GitHub publiques de SonFire03 sur les 31 derniers jours](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sonfire03&bg_color=0c1119&color=c0ccd9&line=ff825d&point=ffb39b&area=true&hide_border=true&hide_title=true)](https://github.com/SonFire03#contribution-graph)
 
 [Voir le calendrier des contributions sur GitHub](https://github.com/SonFire03#contribution-graph)
 
