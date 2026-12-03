@@ -9,6 +9,7 @@
 <p align="center">
   <a href="#cybersécurité-défensive"><strong>Projets cyber</strong></a> ·
   <a href="https://github.com/SonFire03/SonFire-Library"><strong>SonFire Library</strong></a> ·
+  <a href="#contribuer-ou-signaler">Contribuer</a> ·
   <a href="https://github.com/SonFire03?tab=repositories">Tous les dépôts</a>
 </p>
 
@@ -52,3 +53,15 @@ Ce graphique compte les sept projets décrits sur cette page, pas tous les dép�
 Pour les audits, je privilégie la lecture seule. Je structure les résultats pour qu’ils soient réutilisables : constats classés, chronologies et exports. J’utilise des tests automatisés pour vérifier les changements.
 
 </details>
+
+## Contribuer ou signaler
+
+Les dépôts ci-dessous ont un guide de contribution, des modèles d’issue et de pull request et un canal de signalement privé.
+
+| Dépôt | Contribution | Sécurité |
+| :--- | :--- | :--- |
+| **IronAudit** | [Guide](https://github.com/SonFire03/IronAudit/blob/main/CONTRIBUTING.md) | [Signaler en privé](https://github.com/SonFire03/IronAudit/security/advisories/new) |
+| **Mini SOC Dashboard** | [Guide](https://github.com/SonFire03/mini_soc_dashboard/blob/main/CONTRIBUTING.md) | [Signaler en privé](https://github.com/SonFire03/mini_soc_dashboard/security/advisories/new) |
+| **SonFire Library** | [Guide](https://github.com/SonFire03/SonFire-Library/blob/main/CONTRIBUTING.md) | [Signaler en privé](https://github.com/SonFire03/SonFire-Library/security/advisories/new) |
+
+Pour un bug non sensible, utilisez le formulaire d’issue du dépôt concerné. N’y publiez ni identifiants, ni secrets, ni journaux non anonymisés.
