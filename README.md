@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  Je développe des outils pour auditer des systèmes Linux, analyser les alertes d’un lab SOC et documenter les investigations. Côté SonFire, je crée aussi des applis Android.
+  Je développe des outils pour auditer des systèmes Linux, analyser les alertes d’un lab SOC et documenter les investigations.
 </p>
 
 <p align="center">
@@ -28,19 +28,11 @@
 | **[IOCvault](https://github.com/SonFire03/Threat_Intel_Aggregator)** | Normaliser, prioriser et exporter des indicateurs de compromission. |
 | **[PocketSOC](https://github.com/SonFire03/pocketsoc-termux)** | Faire du triage et produire un rapport depuis Termux, sur Android. |
 
-## Les applis SonFire
-
-**[SonFire Control](https://github.com/SonFire03/SonFire-Control)**<br>
-Surveille les capteurs de ton PC Linux et ajuste le volume de chaque appli depuis ton téléphone, en USB. [Démo](https://github.com/SonFire03/SonFire-Control#aper%C3%A7u) · [APK 0.7.0](https://github.com/SonFire03/SonFire-Control/releases/tag/v0.7.0)
-
-**[SonFire Weather](https://github.com/SonFire03/SonFire-Weather)**<br>
-Prévisions heure par heure, radar des pluies observées et widgets Android. [Aperçu](https://github.com/SonFire03/SonFire-Weather#aper%C3%A7u) · [APK de test 0.4.1](https://github.com/SonFire03/SonFire-Weather/releases/tag/v0.4.1-debug)
-
 ## Les projets en un coup d’œil
 
-![Sur les neuf projets présentés : quatre en SOC, DFIR et threat intel, un en durcissement Linux, quatre apps et utilitaires.](assets/profile-domains.svg)
+![Sur les sept projets présentés : quatre en SOC, DFIR et threat intel, un en durcissement Linux, deux apps et utilitaires.](assets/profile-domains.svg)
 
-Ce graphique compte les neuf projets décrits sur cette page, pas tous les dépôts du compte. SonFire Library est un catalogue, pas une application de plus.
+Ce graphique compte les sept projets décrits sur cette page, pas tous les dépôts du compte. SonFire Library est un catalogue, pas une application de plus.
 
 ## Stack et outils
 
