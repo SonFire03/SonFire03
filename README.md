@@ -12,6 +12,12 @@
   <a href="https://github.com/SonFire03?tab=repositories">Tous les dépôts</a>
 </p>
 
+## À la une
+
+![Trois points d’entrée : IronAudit, Mini SOC Dashboard et SonFire Library](assets/profile-projects.svg)
+
+**[IronAudit](https://github.com/SonFire03/IronAudit)** · **[Mini SOC Dashboard](https://github.com/SonFire03/mini_soc_dashboard)** · **[SonFire Library](https://github.com/SonFire03/SonFire-Library)**
+
 ## Cybersécurité défensive
 
 | Projet | À quoi il sert |
@@ -29,6 +35,12 @@ Surveille les capteurs de ton PC Linux et ajuste le volume de chaque appli depui
 
 **[SonFire Weather](https://github.com/SonFire03/SonFire-Weather)**<br>
 Prévisions heure par heure, radar des pluies observées et widgets Android. [Aperçu](https://github.com/SonFire03/SonFire-Weather#aper%C3%A7u) · [APK de test 0.4.1](https://github.com/SonFire03/SonFire-Weather/releases/tag/v0.4.1-debug)
+
+## Les projets en un coup d’œil
+
+![Sur les neuf projets présentés : quatre en SOC, DFIR et threat intel, un en durcissement Linux, quatre apps et utilitaires.](assets/profile-domains.svg)
+
+Ce graphique compte les neuf projets décrits sur cette page, pas tous les dépôts du compte. SonFire Library est un catalogue, pas une application de plus.
 
 ## Stack et outils
 
