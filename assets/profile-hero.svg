@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title description">
+  <title id="title">SonFire03</title>
+  <desc id="description">Cybersécurité défensive, Linux et applications Android.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1"><stop stop-color="#0D1726"/><stop offset="1" stop-color="#211C39"/></linearGradient>
+    <linearGradient id="edge"><stop stop-color="#57E4C5"/><stop offset="1" stop-color="#B9A5FF"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#92BCE3" stroke-opacity=".14"/></pattern>
+    <clipPath id="frame"><rect width="1000" height="300" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="300" fill="url(#background)"/>
+    <path d="M616 0H1000V300H548Z" fill="url(#grid)"/>
+    <path d="M0 0H1000V5H0Z" fill="url(#edge)"/>
+    <g fill="none" stroke="#57E4C5" stroke-width="2">
+      <path d="M806 51l85 48v96l-85 49-85-49V99z" stroke-opacity=".7"/>
+      <path d="M806 67l70 40v80l-70 40-70-40v-80z" stroke-opacity=".26"/>
+      <path d="M806 95c-10 14-30 20-46 22v31c0 25 21 44 46 56 25-12 46-31 46-56v-31c-17-2-36-8-46-22z" stroke="#B9A5FF"/>
+      <path d="M775 152h13l9-15 12 27 9-12h17"/>
+      <path d="M721 99h-42l-19 20h-36m267 76h39l18-18h22m-249 18h-50l-17-17h-38" stroke-opacity=".45"/>
+    </g>
+    <circle cx="624" cy="119" r="4" fill="#57E4C5"/><circle cx="970" cy="177" r="4" fill="#B9A5FF"/>
+    <text x="54" y="71" fill="#57E4C5" font-family="monospace" font-size="16" letter-spacing="3">GITHUB / PROJETS</text>
+    <text x="48" y="159" fill="#F3F7FC" font-family="system-ui,sans-serif" font-size="81" font-weight="800">SonFire03</text>
+    <text x="54" y="206" fill="#D6DEF1" font-family="system-ui,sans-serif" font-size="25">Cybersécurité défensive · Linux · Android</text>
+    <rect x="54" y="244" width="210" height="4" rx="2" fill="url(#edge)"/>
+  </g>
+</svg>
