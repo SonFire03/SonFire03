@@ -1,5 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-labelledby="title description">
-<title id="title">Répartition des projets présentés</title><desc id="description">Sept projets présentés : quatre SOC, DFIR et threat intel ; un durcissement Linux ; deux applications et utilitaires.</desc>
-<defs><linearGradient id="bg"><stop stop-color="#0D1726"/><stop offset="1" stop-color="#211C39"/></linearGradient><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#92BCE3" stroke-opacity=".13"/></pattern><clipPath id="frame"><rect width="1000" height="220" rx="24"/></clipPath></defs>
-<g clip-path="url(#frame)" font-family="system-ui,sans-serif"><rect width="1000" height="220" fill="url(#bg)"/><rect x="660" width="340" height="220" fill="url(#grid)"/><text x="38" y="48" font-size="30" fill="#F3F7FC" font-weight="600">Répartition des projets présentés</text><text x="38" y="79" font-size="16" fill="#D6DEF1" font-weight="450">Sélection du profil · bibliothèque exclue</text><rect x="38" y="106" width="519" height="31" rx="8" fill="#57E4C5"/><rect x="562" y="106" width="126" height="31" rx="8" fill="#71C8FF"/><rect x="693" y="106" width="257" height="31" rx="8" fill="#B9A5FF"/><circle cx="45" cy="178" r="6" fill="#57E4C5"/><text x="60" y="184" font-size="18" fill="#D6DEF1" font-weight="550">SOC, DFIR et threat intel : 4</text><circle cx="355" cy="178" r="6" fill="#71C8FF"/><text x="370" y="184" font-size="18" fill="#D6DEF1" font-weight="550">Durcissement Linux : 1</text><circle cx="665" cy="178" r="6" fill="#B9A5FF"/><text x="680" y="184" font-size="18" fill="#D6DEF1" font-weight="550">Apps et utilitaires : 2</text></g><rect x="1" y="1" width="998" height="218" rx="23" fill="none" stroke="#A8B5DC" stroke-opacity=".26"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="278" viewBox="0 0 840 278" role="img" aria-labelledby="titre desc">
+  <title id="titre">Répartition des huit projets présentés</title>
+  <desc id="desc">Quatre en SOC, DFIR et renseignement, deux en Linux et apprentissage, deux en utilitaires. SonFire Library n’est pas compté.</desc>
+  <rect x="1" y="1" width="838" height="276" rx="22" fill="#0d1421" stroke="#304058" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="34" y="48" font-size="29" font-weight="700" fill="#f3f7ff">8 projets présentés</text>
+    <g fill="#e1e9f6" font-size="25">
+      <text x="34" y="98">SOC, DFIR et renseignement</text>
+      <text x="34" y="150">Linux et apprentissage</text>
+      <text x="34" y="202">Utilitaires</text>
+    </g>
+    <g fill="#26334a">
+      <rect x="414" y="80" width="338" height="20" rx="10"/>
+      <rect x="414" y="132" width="338" height="20" rx="10"/>
+      <rect x="414" y="184" width="338" height="20" rx="10"/>
+    </g>
+    <rect x="414" y="80" width="338" height="20" rx="10" fill="#54e0de"/>
+    <rect x="414" y="132" width="169" height="20" rx="10" fill="#9cb7ff"/>
+    <rect x="414" y="184" width="169" height="20" rx="10" fill="#f6ad75"/>
+    <g fill="#f3f7ff" font-size="26" font-weight="700" text-anchor="end">
+      <text x="806" y="99">4</text>
+      <text x="806" y="151">2</text>
+      <text x="806" y="203">2</text>
+    </g>
+    <text x="34" y="250" font-size="21" fill="#b9c9de">SonFire Library est un catalogue et n’est pas compté.</text>
+  </g>
 </svg>
